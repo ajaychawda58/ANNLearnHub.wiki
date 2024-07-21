@@ -15,3 +15,4 @@
 - Document embeddings already present.
 - Find efficient search space algorithm to match emebeddings.
 - kNN and cosine similarity O(n^2).
+- [ScaNN](https://medium.com/analytics-vidhya/scann-faster-vector-similarity-search-69af769ad474)
