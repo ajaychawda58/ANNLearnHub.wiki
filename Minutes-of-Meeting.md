@@ -1,3 +1,4 @@
+# 20.07.2024
 ## Find important features for classification
 
 - Use feature importance attribute from Xgboost or tree based models.
@@ -16,3 +17,15 @@
 - Find efficient search space algorithm to match emebeddings.
 - kNN and cosine similarity O(n^2).
 - [ScaNN](https://medium.com/analytics-vidhya/scann-faster-vector-similarity-search-69af769ad474)
+
+# 27.07.2024
+
+## Finetuning LLMs for Q & A task.
+
+- 
+
+## Time Series Forecasting.
+
+- ARIMA & Statistical Models.
+- [LLMs for Time Series](https://github.com/liaoyuhua/LLM4TS) 
+- [TimeSHAP](https://github.com/feedzai/timeshap)
